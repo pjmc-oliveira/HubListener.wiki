@@ -9,5 +9,5 @@ Jitender Kumar Chhabra, Varun Gupta
 [A Software Metrics Survey](https://pdfs.semanticscholar.org/d005/78247034e52471b0bd0a71a86c4cd95f0644.pdf)  
 S.D.Conte, H.E.Dunsmore, V.Y.Shen, W.M.Zage
 
-[State of the Practice for Software Tools in Medical Imaging](https://gitlab.cas.mcmaster.ca/SEforSC/se4sc/tree/git-svn/SciCompAndSoftEngPapers\KapilEtAl2014MI.pdf)
+[State of the Practice for Software Tools in Medical Imaging](https://gitlab.cas.mcmaster.ca/SEforSC/se4sc/tree/git-svn/SciCompAndSoftEngPapers\KapilEtAl2014MI.pdf)  
 Vasudha Kapil, Spencer Smith, Jacques Carette
