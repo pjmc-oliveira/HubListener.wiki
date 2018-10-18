@@ -16,4 +16,7 @@ Vasudha Kapil, Spencer Smith, Jacques Carette
 Vasudha Kapil, Spencer Smith, Jacques Carette
 
 [State of the practice for mesh generation and mesh processing software](https://www.researchgate.net/publication/305828395_State_of_the_practice_for_mesh_generation_and_mesh_processing_software)  
-Spencer Smith, Adam Lazzarato, Jacques Carette
+W. Spencer Smith, D. Adam Lazzarato, Jacques Carette
+
+[State of the Practice for GIS Software](https://arxiv.org/pdf/1802.03422.pdf)  
+W. Spencer Smith, D. Adam Lazzarato, Jacques Carette
