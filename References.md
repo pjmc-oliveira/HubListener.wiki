@@ -11,3 +11,9 @@ S.D.Conte, H.E.Dunsmore, V.Y.Shen, W.M.Zage
 
 [State of the Practice for Software Tools in Medical Imaging](https://gitlab.cas.mcmaster.ca/SEforSC/se4sc/tree/git-svn/SciCompAndSoftEngPapers\KapilEtAl2014MI.pdf)  
 Vasudha Kapil, Spencer Smith, Jacques Carette
+
+[State of the Practice for Software Tools in Spatial Analysis](https://gitlab.cas.mcmaster.ca/SEforSC/se4sc/tree/git-svn/SciCompAndSoftEngPapers\KapilEtAl2014SA.pdf)  
+Vasudha Kapil, Spencer Smith, Jacques Carette
+
+[State of the practice for mesh generation and mesh processing software](https://www.researchgate.net/publication/305828395_State_of_the_practice_for_mesh_generation_and_mesh_processing_software)  
+Spencer Smith, Adam Lazzarato, Jacques Carette
