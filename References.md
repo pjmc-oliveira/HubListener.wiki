@@ -20,3 +20,16 @@ W. Spencer Smith, D. Adam Lazzarato, Jacques Carette
 
 [State of the Practice for GIS Software](https://arxiv.org/pdf/1802.03422.pdf)  
 W. Spencer Smith, D. Adam Lazzarato, Jacques Carette
+
+[Radio Astronomy Software: State of Practice](https://gitlab.cas.mcmaster.ca/SEforSC/se4sc/tree/git-svn/SciCompAndSoftEngPapers\ZengEtAl2014RA.pdf)  
+Zheng Zeng, Spencer Smith, Jacques Carette
+
+[State of the Practice for Developing Oceanographic Software](http://www.cas.mcmaster.ca/cas/0reports/CAS-15-02-SS.pdf)  
+Spencer Smith, Yue Sun, Jacques Carette
+
+[Seismology software: state of the practice](https://link.springer.com/article/10.1007/s10950-018-9731-3)  
+W. Spencer Smith, Zheng Zeng, Jacques Carette
+
+[Statistical Software for Psychology: Comparing Development Practices Between CRAN and Other Communities](https://arxiv.org/abs/1802.07362)  
+Spencer Smith, Yue Sun, Jacques Carette
+
