@@ -20,7 +20,7 @@ To use HubListener, you must have a valid GitHub personal access token.  To crea
 This file can now be used by HubListener to connect to open GitHub repositories and pull GitHub metrics.
 
 # First Run
-1. Drop _auth_token.txt_ into the HubListener directory
-2. In your terminal of choice, move to the HubListener directory
+1. Drop _auth_token.txt_ into the HubListener `src` directory
+2. In your terminal of choice, move to the HubListener `src` directory
 3. run `npm install` to fetch all npm dependencies
 4. to run HubListener, run `node app.js` from the HubListener directory and follow the usage instructions.
