@@ -5,17 +5,16 @@ Follow the guide on the [[Quick Start]] wiki page to create a working HubListene
 
 Please read the [HubListener Development Plan](https://github.com/pjmc-oliveira/HubListener/blob/master/Doc/DevelopmentPlan/DevelopmentPlan.pdf) to familiarize yourself with our team, schedule, workflow and coding style requirements.
 
-# Project Structure
-The HubListener project structure should be relatively intuitive.  Important directories are outlined below.
+# ZenHub
+In addition to following the [[Quick Start]] guide, contributors will need to connect to [ZenHub](http://zenhub.com/) using their GitHub credentials.
 
-* `src` contains all HubListener code
-* `Doc` contains all documentation related to design and usage of HubListener  
-TODO: expand on structure of Doc subdirectories
+Once you are connected, find HubListener under "open source repos" to view the ZenHub project board.  
 
-# Working on HubListener
+The ZenHub Project Board is used to track issue dependencies and effort as _story points_.  
+1 story point is defined as 1 hour of estimated work.  
 
-## The HubListener Team
-
-The HubListener team uses the agile SDLC methodology.
-
-Scrums are held twice weekly and led by our Scrum Master, [Piranaven Selva](https://github.com/selvatp)
+# Issue Tracking
+* All issues should be assigned relevant labels, assignees and should be opened with a meaningful comment.  
+* New issues should be assigned dependencies and story points through ZenHub.  
+* Issues should be closed before the end date of the assigned sprint  
+* Issue status should be managed on the [HubListener GitHub main project board](https://github.com/pjmc-oliveira/HubListener/projects/1).  The ZenHub project board will be automatically updated to reflect these changes.  
