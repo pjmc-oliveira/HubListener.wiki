@@ -18,3 +18,4 @@ The ZenHub Project Board is used to track issue dependencies and effort as _stor
 * New issues should be assigned dependencies and story points through ZenHub.  
 * Issues should be closed before the end date of the assigned sprint  
 * Issue status should be managed on the [HubListener GitHub main project board](https://github.com/pjmc-oliveira/HubListener/projects/1).  The ZenHub project board will be automatically updated to reflect these changes.  
+* Issues should be closed with a descriptive comment
