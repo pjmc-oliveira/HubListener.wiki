@@ -33,7 +33,7 @@ W. Spencer Smith, Zheng Zeng, Jacques Carette
 [Statistical Software for Psychology: Comparing Development Practices Between CRAN and Other Communities](https://arxiv.org/abs/1802.07362)  
 Spencer Smith, Yue Sun, Jacques Carette
 
-[An Empirical Study of Software Metrics](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/An%20Empirical%20Study%20of%20Software%20Metrics.pdf)
+[An Empirical Study of Software Metrics](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/An%20Empirical%20Study%20of%20Software%20Metrics.pdf)\n
 H. F. Li. & K. Cheung
 
 [An Empirical Study on the Relationship among software quality...](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/An%20Empirical%20Study%20on%20the%20Relationship%20among%20software%20design%20quality%20....pdf)
@@ -43,7 +43,7 @@ Eugenio Capra, Chiara Francalanci & Francesco Merlo
 Ioannis Stamelos, Lefteris Angelis, Apostolos Oikonomou & Georgios L. Bleris
 
 [Empirical Validation of Object-Oriented Metrics
-on Open Source Software for Fault Prediction](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/Empiricial%20Validation%20of%20Object-Oriented%20metrics%20on%20open%20source%20software%20for%20fault%20prediction.pdf)
+on Open Source Software for Fault Prediction](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/Empiricial%20Validation%20of%20Object-Oriented%20metrics%20on%20open%20source%20software%20for%20fault%20prediction.pdf)\n
 Tibor Gyimo´ thy, Rudolf Ferenc, and Istva´n Siket
 
 [Software Metrics Roadmap](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/Software%20Metrics%20-%20Roadmap.pdf)
