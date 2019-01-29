@@ -43,8 +43,8 @@ Eugenio Capra, Chiara Francalanci & Francesco Merlo
 Ioannis Stamelos, Lefteris Angelis, Apostolos Oikonomou & Georgios L. Bleris
 
 [Empirical Validation of Object-Oriented Metrics
-on Open Source Software for Fault Prediction](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/Empiricial%20Validation%20of%20Object-Oriented%20metrics%20on%20open%20source%20software%20for%20fault%20prediction.pdf)\n
+on Open Source Software for Fault Prediction](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/Empiricial%20Validation%20of%20Object-Oriented%20metrics%20on%20open%20source%20software%20for%20fault%20prediction.pdf)<br/>
 Tibor Gyimo´ thy, Rudolf Ferenc, and Istva´n Siket
 
-[Software Metrics Roadmap](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/Software%20Metrics%20-%20Roadmap.pdf)
+[Software Metrics Roadmap](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/Software%20Metrics%20-%20Roadmap.pdf)<br/>
 Norman Fenton & Martin Neil
