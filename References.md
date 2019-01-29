@@ -33,10 +33,10 @@ W. Spencer Smith, Zheng Zeng, Jacques Carette
 [Statistical Software for Psychology: Comparing Development Practices Between CRAN and Other Communities](https://arxiv.org/abs/1802.07362)  
 Spencer Smith, Yue Sun, Jacques Carette
 
-[An Empirical Study of Software Metrics](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/An%20Empirical%20Study%20of%20Software%20Metrics.pdf)\n
+[An Empirical Study of Software Metrics](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/An%20Empirical%20Study%20of%20Software%20Metrics.pdf)<br/>
 H. F. Li. & K. Cheung
 
-[An Empirical Study on the Relationship among software quality...](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/An%20Empirical%20Study%20on%20the%20Relationship%20among%20software%20design%20quality%20....pdf)
+[An Empirical Study on the Relationship among software quality...](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/An%20Empirical%20Study%20on%20the%20Relationship%20among%20software%20design%20quality%20....pdf)<br/>
 Eugenio Capra, Chiara Francalanci & Francesco Merlo 
 
 [Code Quality Analysis on Open Source Software Development](https://github.com/pjmc-oliveira/HubListener/blob/master/ReferenceMaterial/Code%20Quality%20Analysis%20in%20Open%20Source%20Software%20Developement.pdf)
