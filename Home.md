@@ -6,4 +6,4 @@ To get started with using HubListener, visit the [[Quick Start]] page.
 
 To get started with contributing to HubListener, visit the [[Contributor's Guide]].
 
-To read the research papers that laid the foundation for HubListener, visit the [[References]]
+To read the research papers that provided the foundation for HubListener, visit the [[References]]
