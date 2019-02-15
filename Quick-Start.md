@@ -5,7 +5,11 @@ To get the latest version of HubListener, download or clone the repository at [h
 
 # Node.js
 Download and install [Node.js](https://nodejs.org/en/download/)  
-Either the latest LTS version or the current version would be appropriate.
+Either the latest LTS version or the current version would be appropriate.  
+
+# Python  
+Download and install the latest stable release of [Python 3](https://www.python.org/downloads/)  
+The Python installer will also install pip, ensure this option remains selected.  
 
 # GitHub API token
 To use HubListener, you must have a valid GitHub personal access token.  To create one, follow the instructions below:
@@ -13,15 +17,15 @@ To use HubListener, you must have a valid GitHub personal access token.  To crea
 1. Log into GitHub and visit the [Personal Access Tokens page](https://github.com/settings/tokens)
 2. Click "Generate new token"
 3. Use any token description that is meaningful to you (such as HubListener)
-4. Select the **public_repo** scope
+4. Select the `public_repo` scope
 5. Click "generate token"
-6. Copy the token string to a file and save it as **auth_token.txt**
+6. Copy the token string to a file and save it as `auth_token.txt`  
 
 This file can now be used by HubListener to connect to open GitHub repositories and pull GitHub metrics.
 
 # First Run
-1. Drop _auth_token.txt_ into the HubListener `src` directory
+1. Drop `auth_token.txt` into the HubListener `src` directory
 2. In your terminal of choice, move to the HubListener `src` directory
 3. Run `npm install` to fetch all npm dependencies
-4. Run `pip install -r requirements.txt` to fetch all the python dependencies (Make sure you are on pip & Python 3!) 
-5. To run HubListener, run `node app.js` from the HubListener directory and follow the usage instructions.
+4. Run `pip install -r requirements.txt` to fetch all python dependencies  
+5. To run HubListener, run `node app.js` from the HubListener `src` directory and follow the usage instructions.
