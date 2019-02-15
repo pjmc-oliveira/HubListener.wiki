@@ -23,4 +23,5 @@ This file can now be used by HubListener to connect to open GitHub repositories 
 1. Drop _auth_token.txt_ into the HubListener `src` directory
 2. In your terminal of choice, move to the HubListener `src` directory
 3. Run `npm install` to fetch all npm dependencies
-4. To run HubListener, run `node app.js` from the HubListener directory and follow the usage instructions.
+4. Run `pip install -r requirements.txt` to fetch all the python dependencies (Make sure you are on pip & Python 3!) 
+5. To run HubListener, run `node app.js` from the HubListener directory and follow the usage instructions.
