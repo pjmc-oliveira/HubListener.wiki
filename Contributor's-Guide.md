@@ -32,3 +32,9 @@ To simplify JSDocs generation, we have created a dev script, `dev.js`, that will
 To run the script, navigate to `src` in your terminal of choice, and execute `npm run dev`.  
 
 Generated JSDoc files should be added to `.gitignore`.
+
+# Automated Testing - AVA 
+We use AVA to accomplish our Automated Unit Testing. 
+To learn more about using AVA, visit [https://github.com/avajs/ava](https://github.com/avajs/ava)
+
+To run the automated testing, run "npm test" from the src directory. 
