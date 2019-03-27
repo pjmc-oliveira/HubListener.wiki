@@ -38,3 +38,20 @@ We use AVA to accomplish our Automated Unit Testing.
 To learn more about using AVA, visit [https://github.com/avajs/ava](https://github.com/avajs/ava)
 
 To run the automated testing, run "npm test" from the src directory. 
+
+# WebUI Setup 
+## Server Setup 
+
+To set up the server for Web Client you should do one of the two below options :
+
+1. NODEMON 
+Navigate to `src` in your terminal of choice, and execute `npx run index.js`. 
+This is will launch the server. Any change you make to the source code will restart the server 
+
+2.NODE
+Navigate to `src` in your terminal of choice, and execute `npm start`. 
+
+## Web Client Launch 
+Once the server has been setup, you are ready to launch. 
+To launch the Web Client, simply open a web browser of your choice and enter into your address bar:
+`localhost:8080/index.html`
