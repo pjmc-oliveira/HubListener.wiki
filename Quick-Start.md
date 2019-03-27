@@ -28,4 +28,4 @@ This file can now be used by HubListener to connect to open GitHub repositories 
 2. In your terminal of choice, move to the HubListener `src` directory
 3. Run `npm install` to fetch all npm dependencies
 4. Run `pip install -r requirements.txt` to fetch all python dependencies  
-5. To run HubListener, run `node app.js` from the HubListener `src` directory and follow the usage instructions.
+5. To run HubListener, run `node app.js --url<REPO URL> --out results.csv` from the HubListener `src` directory and follow the usage instructions.
