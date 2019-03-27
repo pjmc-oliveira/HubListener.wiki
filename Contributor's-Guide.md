@@ -48,7 +48,7 @@ To set up the server for Web Client you should do one of the two below options :
 Navigate to `src` in your terminal of choice, and execute `npx run index.js`. 
 This is will launch the server. Any change you make to the source code will restart the server 
 
-2.NODE
+2. NODE
 Navigate to `src` in your terminal of choice, and execute `npm start`. 
 
 ## Web Client Launch 
