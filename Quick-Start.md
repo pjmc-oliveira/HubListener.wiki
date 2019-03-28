@@ -11,6 +11,10 @@ Either the latest LTS version or the current version would be appropriate.
 Download and install the latest stable release of [Python 3](https://www.python.org/downloads/)  
 The Python installer will also install pip, ensure this option remains selected.  
 
+# SQLite3  
+OSX users should have SQLite3 already installed on their machines.  
+Windows users should download the [32-bit precompiled binaries and tools](https://www.sqlite.org/download.html) to the `C:\Windows\System32` directory.
+
 # GitHub API token
 To use HubListener, you must have a valid GitHub personal access token.  To create one, follow the instructions below:
 
