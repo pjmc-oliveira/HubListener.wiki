@@ -9,6 +9,7 @@ Either the latest LTS version or the current version would be appropriate.
 
 # Python  
 Download and install the latest stable release of [Python 3](https://www.python.org/downloads/)  
+Python should be accessible on the terminal as `python3`.  
 The Python installer will also install pip, ensure this option remains selected.  
 
 # SQLite3  
