@@ -23,12 +23,12 @@ To use HubListener, you must have a valid GitHub personal access token.  To crea
 3. Use any token description that is meaningful to you (such as HubListener)
 4. Select the `public_repo` scope
 5. Click "generate token"
-6. Copy the token string to a file and save it as `auth_token.txt`  
+6. Copy the token string to a file and save it as `auth_token.txt` to the HubListener `src` directory.  
 
 This file can now be used by HubListener to connect to open GitHub repositories and pull GitHub metrics.
 
 # First Run
-1. Drop `auth_token.txt` into the HubListener `src` directory
+1. Ensure `auth_token.txt` is present in the HubListener `src` directory
 2. In your terminal of choice, move to the HubListener `src` directory
 3. Run `npm install` to fetch all npm dependencies
 4. Run `pip install -r requirements.txt` to fetch all python dependencies  
